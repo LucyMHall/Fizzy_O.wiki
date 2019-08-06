@@ -12,8 +12,11 @@ Initial Set up:
 const styles = StyleSheet.create({
   nameOfClass: {
     flex: 1,
+    backgroundColor: #304204
+  }
+
 });
 ```
-   * You can then assign these classes to components e.g. `<View style={styles.nameOfClass}>
+   * You can then assign these classes to components e.g. `<View style={styles.nameOfClass}>`
 
 
