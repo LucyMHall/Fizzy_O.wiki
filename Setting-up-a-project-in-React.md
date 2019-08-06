@@ -7,6 +7,13 @@ Initial Set up:
 * You should have index.js (provides entry point into app) and 
 * In App.js 
    *  has a bit at the top where you load main components in e.g. View, Text, StyleSheet
-   *  in the stylesheet section `const styles = StyleSheet.create({ ` , you can create JS objects which allow you to define classes `nameOfClass: {} ` which hold properties which you can assign to components e.g. `backgroundColor: '#809034` -> `<View style={styles.nameOfClass}>
+   *  in the stylesheet section you can create a new StyleSheet JS object which contains classes (way of grouping certain styles) which have properties on them
+```
+const styles = StyleSheet.create({
+  nameOfClass: {
+    flex: 1,
+});
+```
+   * You can then assign these classes to components e.g. `<View style={styles.nameOfClass}>
 
 
