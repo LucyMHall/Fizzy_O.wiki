@@ -1,6 +1,6 @@
 # Welcome to the Fizzy_O wiki!
 
-#Our Stack:
+# Our Stack:
 
 ## Testing: Enzyme and Jest
 - **Why Jest?** it makes a node enviroment which mimics the actual environment
