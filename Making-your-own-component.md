@@ -1,0 +1,4 @@
+- Make a directory called `components`
+- make a file with the name of whatever your component does e.g. `FetchLocation.js`
+- at the top of the file import React `import React from 'react':`
+- then make the component: `const nameOfComponent = props =>
