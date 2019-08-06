@@ -1,10 +1,15 @@
 # Welcome to the Fizzy_O wiki!
 
+#Our Stack:
+
 ## Testing: Enzyme and Jest
+- **Why Jest?** it makes a node enviroment which mimics the actual environment
+- **Why Enzyme?**
+
 
 ## Data Persistance: AsyncStorage
 - **Why?** It is built into React Native already and is commonly used so documentation should be strong
-It is recommended that you use an abstraction on top of this for anything other than light usage
+- It is recommended that you use an abstraction on top of this for anything other than light usage
 - data is stored slightly differently for iOS and Android
 - it uses an API to return a `promise` object
 Further information: https://facebook.github.io/react-native/docs/asyncstorage.html
