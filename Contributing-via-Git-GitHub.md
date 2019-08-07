@@ -31,6 +31,8 @@ When mobbing or pairing, commits should include all co-authors
 $ git commit -m "refactor: add helper for feature tests
 >
 >
-Co-authored-by: name <name@example.com>
-Co-authored-by: another-name <another-name@example.com>"
+Co-authored-by: Lucy <lucymhall1995@gmail.com>
+Co-authored-by: Monika <kaczanowskamonika@gmail.com>
+Co-authored-by: Petra <petra.pogacsas@gmail.com>
+Co-authored-by: Ruth <ruthmoog@gmail.com>"
 ```
