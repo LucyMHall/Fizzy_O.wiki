@@ -16,7 +16,7 @@ export default class UselessTextInput extends Component {
     return (
       <View style={{ justifyContent: "center", padding: 10 }}>
         <TextInput
-          style={{ height: 40, width: 300, borderColor: 'orange', borderWidth: 5, marginTop: 100,  }}
+          style={{ height: 60, width: 300, borderColor: 'orange', borderWidth: 5, marginTop: 100,  }}
           onChangeText={(text) => this.setState({ text })}
           value={this.state.text}
         />
