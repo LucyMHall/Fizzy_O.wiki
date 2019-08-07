@@ -9,7 +9,7 @@ import { TextInput } from 'react-native';
 export default class UselessTextInput extends Component {
   constructor(props) {
     super(props);
-    this.state = { text: 'Useless Placeholder' };
+    this.state = { text: 'Input Text' };
   }
 
   render() {
