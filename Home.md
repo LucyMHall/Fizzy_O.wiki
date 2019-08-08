@@ -3,6 +3,7 @@
 # Our Stack:
 
 ## Testing: Enzyme and Jest
+[Jest Docs for React Native](https://jestjs.io/docs/en/tutorial-react-native)
 - **Why Jest?** it makes a node enviroment which mimics the actual environment
 - **Why Enzyme?**
 
