@@ -9,6 +9,7 @@ We use semantic commit messages starting with the following keywords:
 * refactor - cleaning up code or linting or other code quality changes
 * style - purely styling or prettifying features
 * test - adds a new test
+* wip - work in progress that doesn't complete a feature
 
 The commit message after the keyword should complete the sentence:
 "if enabled, this commit will..."
